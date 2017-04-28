@@ -1,5 +1,4 @@
-# API Methods
-### cities
+## cities
 
 |Info|Description|
 |----------|-----------------|
@@ -17,7 +16,7 @@ Sample Response
  {"phone": "+91 44 3355 1000", "name": "Chennai", "id": 6}]
 ```
 
-### change-city 
+## change-city 
 #### API currently unused
 
 |Info|Description|
@@ -33,7 +32,7 @@ Sample response
 {"status": "OK"}
 ```
 
-### register-device
+## register-device
 
 |Info|Description|
 |----------|-----------------|
@@ -58,7 +57,8 @@ Sample Response
 }
 ```
 
-### get-area-info
+## get-area-info
+#### API currently unused
 
 |Info|Description|
 |----------|-----------------|
@@ -97,7 +97,7 @@ Sample "pincode_map" ->
    },
 ```
 
-### update-version-number
+## update-version-number
 
 |Info|Description|
 |----------|-----------------|
@@ -118,13 +118,12 @@ Response Params:
  * analytics & konotor data (TBD)
 
 
-## Session APIs
-
 ### register-member
+#### API currently unused
 
 |Info|Description|
 |----------|-----------------|
-|url|/mapi/v2.0.0/register-member/|
+|url|/mapi/v2.0.0/member/create/|
 |method|POST|
 |Request Body Params|user_details:A JSON with the registration details|
 |Response Params|JSON object with status, visitor_id, message, error_type, bb_token, settings.|
@@ -148,11 +147,11 @@ Response Description
 * error_type: Sent iff status is not “OK”. One of the following: “internal_server_error”, “captcha_error”, “invalid_field”, “invalid_user”, “email_already_exists”
 * bb_token: The aforementioned BBAUTHTOKEN to be sent with all subsequent requests. A successful registration call will also implicitly log the user in. bb_token will not be sent if the status is not “OK”.
 
-### login
+## login
 
 |Info|Description|
 |----------|-----------------|
-|url|/mapi/v2.0.0/login/|
+|url|/mapi/v2.0.0/member/login/|
 |method|POST|
 |Request Body Params|email & password|
 |Response Params|JSON object with status, visitor_id, message, error_type, bb_token, settings, user_details
@@ -167,11 +166,11 @@ Response Description:
 * bb_token: The aforementioned X-BB-Auth-Token to be sent with all subsequent requests. A successful registration call will also implicitly log the user in. bb_token will not be sent if the status is not “OK”.
 * user_details -> User details (TBD)
 
-### social-login
+## social-login
 
 |Info|Description|
 |----------|-----------------|
-|url|/mapi/v2.0.0/social-login/|
+|url|/mapi/v2.0.0/member/login/social/|
 |method|POST|
 |Request Body Params|social_login_type & social_login_params|
 |Response|In case the account with the email specified in social_login_params is not found, an error code of 183 (member not registered) is returned. Otherwise, same response as _login_ is returned
@@ -188,106 +187,6 @@ Request Body Params Description:
  * id - String, social account unique ID (optional)
  * verified - boolean, indicates whether the account is verified
 
-### social-register-member
-Same as _social-login_ but takes an additional request parameter, "city_id".
-
-## Dynamic Page APIs
-
-### get-dynamic-page
-
-|Info|Description|
-|----------|-----------------|
-|url|/mapi/v2.0.0/get-dynamic-page/|
-|method|GET|
-|authentication required|No|
-|Request Params|screen (String)|
-
-Response: A JSON object described below
-
-```
-{ ‘status’: <integer>,
-  ‘message’: <string>,
-  ‘response’ : { 
-           ‘section_info’: {
-               ‘sections’ : [{
-                   ‘section_type’: <string>,
-                   ‘title’: { ‘text’: <string>,
-                              ‘rendering_id’: <integer> },
-                   ‘description’: { ‘text’: <string>,
-                                          ‘rendering_id’: <integer> },
-                   ‘rendering_id’: <integer>,
-                   ‘items’: [{
-                         ‘id’: <string>,
-                         ‘title’: { ‘text’: <string>,
-                                    ‘rendering_id’: <integer> },
-                         ‘description’: { ‘text’: <string>,
-                                                ‘rendering_id’: <integer> } ,
-                         ‘image’: <string>,
-                         ‘destination’: {
-                               ‘dest_type’: <string>,
-                               ‘dest_slug’: <string>,
-                               ‘version’: <string>}, …
-                         },
-                         ‘rendering_id’: <integer>,
-                         ‘sub_items’: [{<Each object has same structure as item object>},...]
-                       },...],
-                   ‘more’: {
-                           ‘title’: { ‘text’: <string>,
-                                      ‘rendering_id’: <integer> },
-                           ‘description’: { ‘text’: <string>,
-                                                 ‘rendering_id’: <integer> } ,
-                           ‘image’: <string>,
-                           ‘destination’: {
-                                 ‘dest_type’: <string>,
-                                 ‘dest_slug’: <string>,
-                                 ‘version’: <string>}, …
-                             },
-                           ‘rendering_id’: <integer>,
-                      }
-                },...], // End of sections 
-            ‘renderers’: {
-                   <rendering_id>: {
-                        ‘text_color’: <string>,
-                        ‘background_color’: <string>,
-                        ‘padding’: <integer>,
-                        ‘margin’: <integer>,
-                        ‘alignment’: <integer>,
-                        ‘visible’: <bool>,
-                        ‘orientation’: <integer>,
-                        ‘ordering’: <string>
-                },  // End of renderers
-             ‘analytics_attr’: {
-                <section-item-id>: {
-                        <string>: <string>,...
-                       },...
-                }, // End of analytics_attr
-            } // End of section_info
-       }
-}
-```
-
-* In case of ERROR:
- * status -> Non-zero status
- * message: A human readable error message. 
- * response: An empty json-object
-* In case of SUCCESS:
- * status -> 0
- * message: ‘success’
- * section_type: String, can have following values-
-  * banner
-  * salutation
-  * menu
-  * product_carousel
-  * non_product_carousel
-  * ad-image
-  * tile
-  * info-widget
-  * msg
-  * grid
-* In ‘more’ when there’s no-image, then description/title (whichever is present) should be centered vertically. When both description and title are present, the title should be at the top and description should be at the vertical center.
-* rendering_type -> Nullable. The only other value, it will have is ‘in_place’ which means it has a toggling behavior.
-* orientation -> Integer, can be either 0 (Vertical) or 1 (Horizontal)
-* ordering -> String, will have following three values:
- * “t,i,d”: Title-Image-Description (default)
- * “t,d,i": Title-Description-Image
- * “i,t,d”: Image-Title-Description
+## social-register-member
+|url|/mapi/v2.0.0/member/member/login/social/|
+Same as /login/social/ API but takes an additional request parameter, "city_id".
