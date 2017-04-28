@@ -13,6 +13,14 @@ API is triggered when user is signing up.
 ### [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
 API is called when user logs in to the account.
 
+### [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
+API is called when user logs in to the account.
+
+### [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
+API is called when user logs in to the account.
+
+***
+
 
 ### [change-city](https://github.com/sagarKumar77/l2e/wiki/Change-city-API) 
 ###### _API currently unused_ 
@@ -27,3 +35,4 @@ To get all the details about the areas in the city.
 ### [update-version-number](https://github.com/sagarKumar77/l2e/wiki/Update-version-number-API)
 ###### _API currently unused_
 To update the version number of the app.
+***
