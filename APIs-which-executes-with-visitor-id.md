@@ -1,164 +1,31 @@
 # [cities](https://github.com/sagarKumar77/l2e/wiki/Cities-API) 
 To get the details of all the cities which BigBasket is serving.
 
-# change-city 
+# [change-city](https://github.com/sagarKumar77/l2e/wiki/Change-city-API) 
 #### _API currently unused_
+To change the selected city.
 
-## register-device
+# [register-device](https://github.com/sagarKumar77/l2e/wiki/Register-device-API)
+To get the visitor id.
 
-|Info|Description|
-|----------|-----------------|
-|url|/mapi/v2.0.0/register-device/|
-|method|POST|
-|Request Body Params|device_id,city_id,properties|
-|Response|JSON object with status, visitor_id|
+# [get-area-info](https://github.com/sagarKumar77/l2e/wiki/Get-area-information-API)
+#### _API currently unused_
+To get all the details about the areas in the city.
 
-|Request Params| Description|
-|--------------|------------|
-|device_id| The device's UUID|
-|city_id| city chosen in the app|
-|properties| a JSON object with the following keys: platform, os_name, os_version, app_version, device_make, device_model, screen_resolution, screen_dpi.|
+# [update-version-number](https://github.com/sagarKumar77/l2e/wiki/Update-version-number-API)
+#### _API currently unused_
+To update the version number of the app.
 
-Sample Response
-```json
-{
-    "status": "OK",
-    "message": null,
-    "visitor_id": "MzE1MjQ2NTQ0Mw==",
-    "settings": {}
-}
-```
+# [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
+API is triggered when user is signing up.
 
-## get-area-info
-#### API currently unused
-
-|Info|Description|
-|----------|-----------------|
-|url|/mapi/v2.0.0/get-area-info/|
-|method|GET|
-
-Response ->
-```
-{ "status": <integer>,
-  "message": <string>,
-  "response" : { 
-  "pincode_map": a javascript object mapping pin codes (integers) to javascript arrays of area names.
-   }
-}
-```
-
-Sample "pincode_map" ->
-```json
-{
-   "pincode_map": {
-       "560001": [
-           "Bangalore G.P.O",
-           "Mahatma Gandhi Road",
-           "Vittal Mallya Road",
-           "St. Marks Road",
-           "Shivajinagar",
-           "Race Course Road"
-       ],
-       "560002": [
-           "Bangalore City H.O",
-           "Avenue Road"
-       ],
-       "560003": [
-           "Malleswaram"
-       ]
-   },
-```
-
-## update-version-number
-
-|Info|Description|
-|----------|-----------------|
-|url|/mapi/v2.0.0/update-version-number/|
-|method|POST|
-
-Request Body Params:
-
-|Key Name|Key Description|
-|--------|---------------|
-|device_id|The device's UUID|
-|app_version|application version|
-
-Response Params:
-
-* JSON object with status, response
- * status -> 0
- * analytics & konotor data (TBD)
+# [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
+API is called when user logs in to the account.
 
 
-### register-member
-#### API currently unused
+# [member/login/social](https://github.com/sagarKumar77/l2e/wiki/Member-login-social-API)
+API is used when user signs in using social media account.
 
-|Info|Description|
-|----------|-----------------|
-|url|/mapi/v2.0.0/member/create/|
-|method|POST|
-|Request Body Params|user_details:A JSON with the registration details|
-|Response Params|JSON object with status, visitor_id, message, error_type, bb_token, settings.|
-
-user_details will have these fields:
-
-|Key Name|Key description|
-|--------|---------------|
-|email|String|
-|password|String|
-|first_name|String|
-|last_name|String|
-|city_id|Integer|
-
-Response Description
-
-* status -> "OK" | "ERROR" if status is "ERROR" message will contain the error message.
-* visitor_id: This value may be ignored by the client, since it’s also set in the HTTP Cookie.
-* m_id -> String, represents the member identifier
-* message: A human readable error message. Sent if status is not “OK”.
-* error_type: Sent iff status is not “OK”. One of the following: “internal_server_error”, “captcha_error”, “invalid_field”, “invalid_user”, “email_already_exists”
-* bb_token: The aforementioned BBAUTHTOKEN to be sent with all subsequent requests. A successful registration call will also implicitly log the user in. bb_token will not be sent if the status is not “OK”.
-
-## login
-
-|Info|Description|
-|----------|-----------------|
-|url|/mapi/v2.0.0/member/login/|
-|method|POST|
-|Request Body Params|email & password|
-|Response Params|JSON object with status, visitor_id, message, error_type, bb_token, settings, user_details
-
-Response Description:
-
-* status -> "OK" | "ERROR" if status is "ERROR" message will contain the error message.
-* visitor_id: This value may be ignored by the client, since it’s also set in the HTTP Cookie.
-* m_id -> String, represents the member identifier
-* message: A human readable error message. Sent only if status is not “OK”.
-* error_type: Sent only if status is not “OK”. One of the following: “internal_server_error”, “invalid_user_pass” (this is deliberately ambiguous)
-* bb_token: The aforementioned X-BB-Auth-Token to be sent with all subsequent requests. A successful registration call will also implicitly log the user in. bb_token will not be sent if the status is not “OK”.
-* user_details -> User details (TBD)
-
-## social-login
-
-|Info|Description|
-|----------|-----------------|
-|url|/mapi/v2.0.0/member/login/social/|
-|method|POST|
-|Request Body Params|social_login_type & social_login_params|
-|Response|In case the account with the email specified in social_login_params is not found, an error code of 183 (member not registered) is returned. Otherwise, same response as _login_ is returned
-
-Request Body Params Description:
-
-* social_login_type - String, and can have following values:-
- * gp (For Google Plus)
- * fb (For Facebook)
-* social_login_params - Json, with following attributes
- * email - String (Mandatory)
- * gender - String (optional)
- * link - String, corresponding gplus/facebook profile link (optional)
- * id - String, social account unique ID (optional)
- * verified - boolean, indicates whether the account is verified
-
-## social-register-member
-|url|/mapi/v2.0.0/member/member/login/social/|
-Same as /login/social/ API but takes an additional request parameter, "city_id".
+# member/create/social
+|url|/mapi/(version)/member/member/login/social/|
+Same as member/login/social/ API but takes an additional request parameter, "city_id".
