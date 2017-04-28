@@ -7,7 +7,7 @@
 |url|/mapi/(version)/member/password/reset/|
 |method|GET|
 
-### Request Parameters
+##### Request Parameters
 * ```email``` - String
 
 
@@ -21,10 +21,10 @@
 |method|POST|
 |authentication required|Yes|
 
-### Request Parameters
+##### Request Parameters
 * ```otp``` - String
 * ```email``` - String
 * ```new_password``` - String
 
-### Response
+##### Response
 {"status": 0, "message": "Password successfully changed", "response": {}}
