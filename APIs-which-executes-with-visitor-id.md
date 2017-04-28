@@ -17,7 +17,8 @@ Sample Response
  {"phone": "+91 44 3355 1000", "name": "Chennai", "id": 6}]
 ```
 
-### change-city #### API currently unused
+### change-city 
+#### API currently unused
 
 |Info|Description|
 |----------|-----------------|
