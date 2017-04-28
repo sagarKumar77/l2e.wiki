@@ -1,5 +1,5 @@
 # [cities](https://github.com/sagarKumar77/l2e/wiki/Cities-API) 
-To get the details of all the cities which BigBasket is serving.
+To get the details of all the cities served by BigBasket.
 
 # [register-device](https://github.com/sagarKumar77/l2e/wiki/Register-device-API)
 To get the visitor id.
