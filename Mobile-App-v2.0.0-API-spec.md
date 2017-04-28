@@ -5,13 +5,13 @@
 
 # API base URL
 * API base URL is /mapi/v2.0.0/
- * e.g. product-list API will be /mapi/v2.0.0/product-list/
+      * e.g. product-list API will be /mapi/v2.0.0/product-list/
 * We follow semantic versioning for API URLs
- * The version format is v<major_ver>.<minor_ver>.<patch_ver>
- * The final RTM build of the apps should ship with API version v2.0.0"
+     * The version format is v<major_ver>.<minor_ver>.<patch_ver>
+     * The final RTM build of the apps should ship with API version v2.0.0"
 
 # BBAUTHTOKEN
-login, if successful returns an opaque string which should be sent along with all further authenticated API calls as an additional HTTP cookie named BBAUTHTOKEN. API end-points which require authentication will return a HTTP 401 Unauthorized response if this cookie is missing. For API end points where authentication is optional, a request will be treated as unauthenticated if the BBAUTHTOKEN cookie is missing. If the token is past its validity, the server returns a HTTP 401 Unauthorized (like in the case where the BBAUTHTOKEN cookie is missing). A client must always show the appropriate login screen, should it receive a HTTP 401 response for any api call.
+Login, if successful returns an opaque string which should be sent along with all further authenticated API calls as an additional HTTP cookie named BBAUTHTOKEN. API end-points which require authentication will return a HTTP 401 Unauthorized response, if this cookie is missing. If the token validity is expired, the server returns a HTTP 401 Unauthorized (similar to the case when the BBAUTHTOKEN cookie is missing).
 
 # Error Codes
 |Error Type|Error Description|
