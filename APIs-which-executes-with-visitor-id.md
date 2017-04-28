@@ -2,20 +2,7 @@
 To get the details of all the cities which BigBasket is serving.
 
 # change-city 
-#### API currently unused
-
-|Info|Description|
-|----------|-----------------|
-|url|/mapi/v2.0.0/change-city/|
-|method|GET|
-|Request Params|new_city_id|
-|Response|A JSON object with status -> "OK"/"ERROR". If status is "ERROR" message will contain the error message.|
-|authentication required|No|
-
-Sample response
-```json
-{"status": "OK"}
-```
+#### _API currently unused_
 
 ## register-device
 
