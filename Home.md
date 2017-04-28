@@ -24,6 +24,16 @@
 * [Migrating a Queue from RabbitMQ to Kafka](https://github.com/BigBasket/BigBasket/wiki/Migrating-a-Queue-from-RabbitMQ-to-Kafka)
 * [Lessons learnt during New Producer/Consumer rollout related to Kafka Migration](Lessons-learnt-during-New-Producer-Consumer-rollout-related-to-Kafka-Migration)
 
+#### APIs consumed by mobile app
+
+* [APIs which executes with visitor id]
+* [APIs for shopping]
+* [APIs to place an order after shopping]
+* [Dynamic Page APIs]
+* [Customer profile related APIs]
+* [Order specific APIs]
+
+
 #### Payments
 * [Mobile Payment APIs](https://github.com/BigBasket/BigBasket/wiki/Mobile-Payment-APIs)
 
