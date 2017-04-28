@@ -1,7 +1,7 @@
 # [cities](https://github.com/sagarKumar77/l2e/wiki/Cities-API) 
 To get the details of all the cities which BigBasket is serving.
 
-## change-city 
+# change-city 
 #### API currently unused
 
 |Info|Description|
