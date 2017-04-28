@@ -25,7 +25,7 @@
 * [Lessons learnt during New Producer/Consumer rollout related to Kafka Migration](Lessons-learnt-during-New-Producer-Consumer-rollout-related-to-Kafka-Migration)
 
 #### APIs consumed by mobile app
-* [Mobile-App-v2.0.0-API-spec](https://github.com/sagarKumar77/l2e/wiki/Mobile-App-v2.0.0-API-spec)
+* [Mobile-App-API-spec](https://github.com/sagarKumar77/l2e/wiki/Mobile-App-API-spec-(latest-version))
 * [APIs which executes with visitor id](https://github.com/sagarKumar77/l2e/wiki/APIs-which-executes-with-visitor-id)
 * [APIs for shopping]
 * [APIs to place an order after shopping]
