@@ -1,4 +1,4 @@
-## Create Potential Order API
+## Create Potential Order
 
 |Info|Description|
 |----|-----------|
