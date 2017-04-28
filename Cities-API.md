@@ -1,7 +1,7 @@
 
 |Info|Description|
 |----------|-----------------|
-|url|"/mapi/(version)/cities/"|
+|url|/mapi/(version)/cities/|
 |method|GET|
 |response|JSON array, where each object in the array has "name", "id" and "phone"|
 |authentication required|No|
