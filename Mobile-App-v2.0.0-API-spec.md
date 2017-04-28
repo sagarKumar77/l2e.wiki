@@ -5,7 +5,7 @@
 
 # API base URL
 * API base URL is /mapi/v2.0.0/
-      * E.g. product-list API will be /mapi/v2.0.0/product-list/
+     * e.g. product-list API will be /mapi/v2.0.0/product-list/
 * We follow semantic versioning for API URLs
      * The version format is v<major_ver>.<minor_ver>.<patch_ver>
      * The final RTM build of the apps should ship with API version v2.0.0"
