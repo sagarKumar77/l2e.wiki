@@ -3,33 +3,32 @@
 
 
 ### [register-device](https://github.com/sagarKumar77/l2e/wiki/Register-device-API)
-To get the visitor id.
+    To get the visitor id.
 
 
 ### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
-API is triggered when user signs up.
+    API is triggered when user signs up.
 
 
 ### [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
-API is called when user logs in to the account.
+    API is called when user logs in to the account.
 
 ### [member/login/social](https://github.com/sagarKumar77/l2e/wiki/Member-login-social-API)
-API is called when user signs in using social media.
+    API is called when user signs in using social media.
 
 ### member/create/social
-API is called when user signs up using social media and is similar to member/login/social but takes an additional request parameter, "city_id".
+    API is called when user signs up using social media and is similar to member/login/social but takes an additional request parameter, "city_id".
 
 
 ### [change-city](https://github.com/sagarKumar77/l2e/wiki/Change-city-API) 
 ###### _API currently unused_ 
-To change the selected city.
-
+    To change the selected city.
 
 ### [get-area-info](https://github.com/sagarKumar77/l2e/wiki/Get-area-information-API)
 ###### _API currently unused_
-To get all the details about the areas in the city.
+    To get all the details about the areas in the city.
 
 
 ### [update-version-number](https://github.com/sagarKumar77/l2e/wiki/Update-version-number-API)
 ###### _API currently unused_
-To update the version number of the app.
+    To update the version number of the app.
