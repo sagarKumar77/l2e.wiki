@@ -2,8 +2,8 @@
     To create the order from the cart (Internally performs qc_validation and checks for gift items).
 
 
-### [register-device](https://github.com/sagarKumar77/l2e/wiki/Register-device-API)
-    To get the visitor id.
+### [order/shipment](https://github.com/sagarKumar77/l2e/wiki/Order-shipment-API)
+    To get details of payment options,order,wallet options and vouchers.
 
 
 ### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
