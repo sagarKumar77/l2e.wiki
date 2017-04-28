@@ -26,5 +26,5 @@
 * ```email``` - String
 * ```new_password``` - String
 
-
+### Response
 {"status": 0, "message": "Password successfully changed", "response": {}}
