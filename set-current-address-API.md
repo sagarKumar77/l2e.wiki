@@ -10,7 +10,7 @@
 * ```lat``` - Map Latitude (Only applicable for visitor)
 * ```lng``` - Map longitude (Only applicable for visitor)
 
-**Response Parameters when is_transient=1**
+##### Response Parameters when is_transient = 1
 * ```has_qc_errors``` - boolean
 * ```qc_validation_errors_data``` - Json Array
 ```
@@ -28,7 +28,7 @@
 
 If either of ```title```, ```msg``` or ```has_qc_errors``` is present, then show the city change dialog and if user chooses ```Review Basket``` then call ```co-update-basket``` API to change the city.
 
-**Response parameters when is_transient !=1**
+##### Response parameters when is_transient != 1
 * ```addresses``` - Json array:
 ```
 [ 
