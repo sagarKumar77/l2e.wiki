@@ -13,9 +13,11 @@
 ### [order/potential/create](https://github.com/sagarKumar77/l2e/wiki/Create-potential-order-API) 
     To create the order from the cart (Internally performs qc_validation and checks for gift items).
 
+### [order/gifts](https://github.com/sagarKumar77/l2e/wiki/Order-gifts-API) 
+    To Post gift message; API returns details of shipments and order split details(if orders is split).
+
 ### [order/shipment](https://github.com/sagarKumar77/l2e/wiki/Order-shipment-API)
     To get details of payment options,order,wallet options and vouchers.
-
 
 ### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
     API is triggered when user signs up.
