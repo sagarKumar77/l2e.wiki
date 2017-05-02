@@ -16,8 +16,8 @@
 ### [c-incr-i](https://github.com/sagarKumar77/l2e/wiki/API-to-add-product-to-cart)
     To add a product to the cart.
 
-### [member/password/reset](https://github.com/sagarKumar77/l2e/wiki/Member-password-reset-API)
-    API is called when user initiates reset password from login screen. 
+### [product/(product_variant_id)/notify-me/](https://github.com/sagarKumar77/l2e/wiki/Notify-user-API)
+    This API is triggered when user wants to be notified when an OOS product becomes available. 
 
 ### member/create/social
     API is called when user signs up using social media and is similar to member/login/social but takes an additional request parameter, "city_id".
