@@ -14,7 +14,7 @@
     To get the information about sponsored item(s) (If we are displaying amidst product list).
 
 ### [c-incr-i](https://github.com/sagarKumar77/l2e/wiki/API-to-add-product-to-cart)
-    To add the product to the cart.
+    To add a product to the cart.
 
 ### [member/password/reset](https://github.com/sagarKumar77/l2e/wiki/Member-password-reset-API)
     API is called when user initiates reset password from login screen. 
