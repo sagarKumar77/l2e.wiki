@@ -8,7 +8,6 @@
  * ```c_summary``` - JSON Object (Existing section object)
  * ```bin_section_info``` - JSON Array
  * ```category_section_info``` - JSON Array
-```
 
 ### Sample Response
 
