@@ -22,8 +22,8 @@
 ### [voucher/add](https://github.com/sagarKumar77/l2e/wiki/Add-voucher-API)
     API is triggered when voucher is applied to an order.
 
-### [voucher/delete](https://github.com/sagarKumar77/l2e/wiki/Add-voucher-API)
-    API is triggered when voucher is applied to an order.
+### [voucher/delete](https://github.com/sagarKumar77/l2e/wiki/Remove-voucher-API)
+    API is triggered when voucher is removed.
 
 ### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
     API is triggered when user signs up.
