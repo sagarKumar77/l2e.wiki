@@ -13,8 +13,8 @@
 ### [sponsored-items](https://github.com/sagarKumar77/l2e/wiki/Sponsored-items-API)
     To get the information about sponsored item(s) (If we are displaying amidst product list).
 
-### [member/login/social](https://github.com/sagarKumar77/l2e/wiki/Member-login-social-API)
-    API is called when user signs in using social media.
+### [c-incr-i](https://github.com/sagarKumar77/l2e/wiki/API-to-add-product-to-cart)
+    To add the product to the cart.
 
 ### [member/password/reset](https://github.com/sagarKumar77/l2e/wiki/Member-password-reset-API)
     API is called when user initiates reset password from login screen. 
