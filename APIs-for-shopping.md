@@ -10,8 +10,8 @@
     To get the details required to display in the home page.
 
 
-### [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
-    API is called when user logs in to the account.
+### [sponsored-items](https://github.com/sagarKumar77/l2e/wiki/Sponsored-items-API)
+    To get the information about sponsored item(s) (If we are displaying amidst product list).
 
 ### [member/login/social](https://github.com/sagarKumar77/l2e/wiki/Member-login-social-API)
     API is called when user signs in using social media.
