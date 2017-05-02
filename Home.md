@@ -28,7 +28,7 @@
 * [Mobile-app-API-spec](https://github.com/sagarKumar77/l2e/wiki/Mobile-App-API-spec-(latest-version))
 * [APIs which executes with visitor id](https://github.com/sagarKumar77/l2e/wiki/APIs-which-executes-with-visitor-id)
 * [APIs for shopping](https://github.com/sagarKumar77/l2e/wiki/APIs-for-shopping)
-* [APIs to place an order after shopping](https://github.com/sagarKumar77/l2e/wiki/APIs-to-place-an-order-after-shopping/_edit)
+* [APIs to place an order after shopping](https://github.com/sagarKumar77/l2e/wiki/APIs-to-place-an-order-after-shopping)
 * [Dynamic Page APIs]
 * [Customer profile related APIs]
 * [Order specific APIs]
