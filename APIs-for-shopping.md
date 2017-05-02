@@ -13,7 +13,7 @@
 ### [sponsored-items](https://github.com/sagarKumar77/l2e/wiki/Sponsored-items-API)
     To get the information about sponsored item(s) (If we are displaying amidst product list).
 
-### [c-incr-i](https://github.com/sagarKumar77/l2e/wiki/API-to-add-product-to-cart)
+### [c-incr-i](https://github.com/sagarKumar77/l2e/wiki/API-to-add-a-product-to-the-cart)
     To add a product to the cart.
 
 ### [product/(product_variant_id)/notify-me/](https://github.com/sagarKumar77/l2e/wiki/Notify-user-API)
