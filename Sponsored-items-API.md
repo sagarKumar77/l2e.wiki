@@ -15,9 +15,9 @@
 ```
 
 ### Response Parameters:
-In addition to the [get-dynamic-page API](https://github.com/BigBasket/BigBasket/wiki/Mobile-App-v2.0.0-API-spec#get-dynamic-page) response, two additional parameters will be there.
-`page_start` - Number of visible window screens after which the **FIRST** sponsored product item should be displayed 
-`page_offset` - Number of products' offset for displaying **2nd** and subsequent sponsored products
+
+`page_start` - Number of visible window screens after which the **FIRST** sponsored product item should be displayed.
+`page_offset` - Number of products' offset for displaying **2nd** and subsequent sponsored products.
 
 ### Sample Response
 ```
