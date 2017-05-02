@@ -28,8 +28,8 @@
 ### [order/create](https://github.com/sagarKumar77/l2e/wiki/Create-order-API)
     To place an order and returns complete information about placed order and also the additional message to be displayed to the user.
 
-### [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
-    API is called when user logs in to the account.
+### [c-set-i](https://github.com/sagarKumar77/l2e/wiki/API-to-delete-an-item)
+    To delete an item from the cart.
 
 ### [member/login/social](https://github.com/sagarKumar77/l2e/wiki/Member-login-social-API)
     API is called when user signs in using social media.
