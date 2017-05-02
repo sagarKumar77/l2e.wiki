@@ -1,6 +1,9 @@
 ### [cart/summary](https://github.com/sagarKumar77/l2e/wiki/Cart-summary-API)
     To get the cart summary and information.
 
+### [cart/teaser](https://github.com/sagarKumar77/l2e/wiki/Cart-teaser-API)
+    To get the product details that the user may want to buy before checkout (based on previous orders).
+
 ### [order/potential/create](https://github.com/sagarKumar77/l2e/wiki/Create-potential-order-API) 
     To create the order from the cart (Internally performs qc_validation and checks for gift items).
 
