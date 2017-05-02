@@ -1,7 +1,7 @@
 ### [product/list](https://github.com/sagarKumar77/l2e/wiki/Product-List-API) 
     To get the list of products based on request paramaters.
 
-### [product/list](https://github.com/sagarKumar77/l2e/wiki/Auto-search-API) 
+### [autosearch](https://github.com/sagarKumar77/l2e/wiki/Auto-search-API) 
     This API is triggered when user starts searching (Eg: when user starts searching for a product).
 
 ### [product/detail](https://github.com/sagarKumar77/l2e/wiki/Product-detail-API) 
