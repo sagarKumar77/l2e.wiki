@@ -1,5 +1,5 @@
 ### [cart/summary](https://github.com/sagarKumar77/l2e/wiki/Cart-summary-API)
-    To get the cart summary and cart info.
+    To get the cart summary and information.
 
 ### [order/potential/create](https://github.com/sagarKumar77/l2e/wiki/Create-potential-order-API) 
     To create the order from the cart (Internally performs qc_validation and checks for gift items).
