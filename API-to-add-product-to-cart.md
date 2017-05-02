@@ -6,7 +6,6 @@
 |method|POST|
 |authentication required|No|
 
-referrer=pl.pc.grocery-staples.all&prod_id=10000444&qty=1&store_id=77&city_id=1&availability_info_id=77.57
 
 ### Request Parameters
  * ```referrer``` - String
