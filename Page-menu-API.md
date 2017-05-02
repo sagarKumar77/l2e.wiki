@@ -7,7 +7,6 @@
 ### Response Parameters
  * ```section info``` - JSON Array
  * ```menu data``` - JSON Array
-```
 
 ### Sample Response
 
