@@ -1,6 +1,8 @@
+### [cart/summary](https://github.com/sagarKumar77/l2e/wiki/Cart-summary-API)
+    To get the cart summary and cart info.
+
 ### [order/potential/create](https://github.com/sagarKumar77/l2e/wiki/Create-potential-order-API) 
     To create the order from the cart (Internally performs qc_validation and checks for gift items).
-
 
 ### [order/shipment](https://github.com/sagarKumar77/l2e/wiki/Order-shipment-API)
     To get details of payment options,order,wallet options and vouchers.
