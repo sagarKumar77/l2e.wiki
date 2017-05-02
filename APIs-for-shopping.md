@@ -2,8 +2,8 @@
     To get the list of products based on request paramaters.
 
 
-### [register-device](https://github.com/sagarKumar77/l2e/wiki/Register-device-API)
-    To get the visitor id.
+### [page/menu](https://github.com/sagarKumar77/l2e/wiki/Page-menu-API)
+    To get the information required to show up in the navigation bar.
 
 
 ### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
