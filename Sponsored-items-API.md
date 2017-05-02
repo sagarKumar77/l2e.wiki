@@ -16,8 +16,8 @@
 
 ### Response Parameters:
 
-``page_start`` - Number of visible window screens after which the **FIRST** sponsored product item should be displayed.
-``page_offset`` - Offset by number of products for displaying subsequent sponsored products.
+* ``page_start`` - Number of visible window screens after which the **FIRST** sponsored product item should be displayed.
+* ``page_offset`` - Offset by number of products for displaying subsequent sponsored products.
 
 ### Sample Response
 ```
