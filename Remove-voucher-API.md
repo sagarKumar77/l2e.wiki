@@ -4,8 +4,6 @@
 |method|POST|
 |authentication required|Yes|
 
-referrer=co.delivery-options&p_order_id=29227231&wallet=1&is_forgot_voucher=0
-
 ### Request Parameters
  * ```p_order_id``` - String
  * ```is_forgot_voucher``` - integer
