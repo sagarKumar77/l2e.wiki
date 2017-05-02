@@ -19,6 +19,12 @@
 ### [order/shipment](https://github.com/sagarKumar77/l2e/wiki/Order-shipment-API)
     To get details of payment options,order,wallet options and vouchers.
 
+### [voucher/add](https://github.com/sagarKumar77/l2e/wiki/Add-voucher-API)
+    API is triggered when voucher is applied to an order.
+
+### [voucher/delete](https://github.com/sagarKumar77/l2e/wiki/Add-voucher-API)
+    API is triggered when voucher is applied to an order.
+
 ### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
     API is triggered when user signs up.
 
