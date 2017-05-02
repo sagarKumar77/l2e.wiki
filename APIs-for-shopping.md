@@ -27,5 +27,5 @@
 ### [product/summary](https://github.com/sagarKumar77/l2e/wiki/Product-Summary-API)
     To get detailed information about a sku including store availability related data.
 
-### [product/(product_variant_id)/notify-me/](https://github.com/sagarKumar77/l2e/wiki/Notify-user-API)
-    This API is triggered when user wants to be notified when an OOS product becomes available. 
+### [page/discount](https://github.com/sagarKumar77/l2e/wiki/Discount-page-API)
+    This is triggered when user wants shop by discounts. 
