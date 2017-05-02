@@ -1,5 +1,3 @@
-## product/summary API
-
 |Info|Description|
 |----|-----------|
 |url|/mapi/(version)/product/summary|
