@@ -25,9 +25,8 @@
 ### [voucher/delete](https://github.com/sagarKumar77/l2e/wiki/Remove-voucher-API)
     API is triggered when voucher is removed.
 
-### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
-    API is triggered when user signs up.
-
+### [order/create](https://github.com/sagarKumar77/l2e/wiki/Create-order-API)
+    To place an order and returns complete information about placed order and also the additional message to be displayed to the user.
 
 ### [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
     API is called when user logs in to the account.
