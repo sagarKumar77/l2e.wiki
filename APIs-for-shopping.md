@@ -1,10 +1,11 @@
 ### [product/list](https://github.com/sagarKumar77/l2e/wiki/Product-List-API) 
     To get the list of products based on request paramaters.
 
+### [product/detail](https://github.com/sagarKumar77/l2e/wiki/Product-detail-API) 
+    To get the detailed information of a product.
 
 ### [page/menu](https://github.com/sagarKumar77/l2e/wiki/Page-menu-API)
     To get the information required to show up in the navigation bar.
-
 
 ### [page/home](https://github.com/sagarKumar77/l2e/wiki/Home-page-API)
     To get the details required to display in the home page.
