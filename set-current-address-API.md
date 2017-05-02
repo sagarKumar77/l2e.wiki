@@ -1,6 +1,6 @@
 |Info|Description|
 |----|-----------|
-|url|/mapi/v2.2.0/set-current-address/|
+|url|/mapi/(version)/set-current-address/|
 |method|POST|
 |authentication required|No|
 
