@@ -6,8 +6,8 @@
     To get the information required to show up in the navigation bar.
 
 
-### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
-    API is triggered when user signs up.
+### [page/home](https://github.com/sagarKumar77/l2e/wiki/Home-page-API)
+    To get the details required to display in the home page.
 
 
 ### [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
