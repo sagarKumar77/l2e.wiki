@@ -7,6 +7,9 @@
 ### [cart](https://github.com/sagarKumar77/l2e/wiki/Cart-API)
     To get the complete information about the cart.
 
+### [set-current-address](https://github.com/sagarKumar77/l2e/wiki/Set-current-address-API)
+    Changes the delivery address and internally performs qc_validation and returns qc_validation_errors_data.
+
 ### [order/potential/create](https://github.com/sagarKumar77/l2e/wiki/Create-potential-order-API) 
     To create the order from the cart (Internally performs qc_validation and checks for gift items).
 
