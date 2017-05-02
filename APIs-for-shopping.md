@@ -29,3 +29,6 @@
 
 ### [page/discount](https://github.com/sagarKumar77/l2e/wiki/Discount-page-API)
     This is triggered when user wants to shop by discounts. 
+
+### [promo/category/list/](https://github.com/sagarKumar77/l2e/wiki/Promotions-page-API)
+    To display the view when user wants to shop by promotional offers.
