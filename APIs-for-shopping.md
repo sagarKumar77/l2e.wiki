@@ -28,4 +28,4 @@
     To get detailed information about a sku including store availability related data.
 
 ### [page/discount](https://github.com/sagarKumar77/l2e/wiki/Discount-page-API)
-    This is triggered when user wants shop by discounts. 
+    This is triggered when user wants to shop by discounts. 
