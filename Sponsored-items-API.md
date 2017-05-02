@@ -19,7 +19,8 @@ In addition to the [get-dynamic-page API](https://github.com/BigBasket/BigBasket
 `page_start` - Number of visible window screens after which the **FIRST** sponsored product item should be displayed 
 `page_offset` - Number of products' offset for displaying **2nd** and subsequent sponsored products
 
-####Example Response
+### Sample Response
+```
     {  
     "status":0,
     "message":"success",
@@ -125,4 +126,5 @@ In addition to the [get-dynamic-page API](https://github.com/BigBasket/BigBasket
         "page_offset":8,
         "cache_duration":0
     }
-    }
+ }
+```
