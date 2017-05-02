@@ -63,11 +63,11 @@ For all the ```tab_info``` elements, where ```page``` is ```-1``` the client sho
 ```
  * ```header_sel``` - Integer, specifies the index to be selected by default in the ```header_section``` when displaying the dropdown
 
-## Product Next Page API
+## Product List Next Page API
 
 |Info|Description|
 |----|-----------|
-|url|/mapi/v2.0.0/product-next-page/|
+|url|/mapi/(version)/product/list/next|
 |method|GET|
 
 ### Request Parameters
