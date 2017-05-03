@@ -10,8 +10,8 @@
 ### [store-list](https://github.com/sagarKumar77/l2e/wiki/Store-List-API)
     To get the list of specialty stores.
 
-### [c-empty](https://github.com/sagarKumar77/l2e/wiki/Empty-basket-API)
-    API to empty the basket.
+### [member/referral/appvirality/sync/](https://github.com/sagarKumar77/l2e/wiki/API-to-sync-referral-data)
+    To sync the user key of the current login for referral related transactions.
 
 ### [set-current-address](https://github.com/sagarKumar77/l2e/wiki/Set-current-address-API)
     Changes the delivery address and internally performs qc_validation and returns qc_validation_errors_data.
