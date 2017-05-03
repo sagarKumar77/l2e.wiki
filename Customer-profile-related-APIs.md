@@ -15,3 +15,6 @@
 
 ### [member/wallet](https://github.com/sagarKumar77/l2e/wiki/API-to-get-wallet-status)
     To get current wallet status.
+
+### [member/wallet/list](https://github.com/sagarKumar77/l2e/wiki/Wallet-summary-API)
+    To get wallet summary for desired month.
