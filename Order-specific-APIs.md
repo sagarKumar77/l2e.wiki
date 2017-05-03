@@ -13,8 +13,8 @@
 ### [order/slot](https://github.com/sagarKumar77/l2e/wiki/Change-slot-API)
     To change the slot for an order (As POST).
 
-### [member/login/social](https://github.com/sagarKumar77/l2e/wiki/Member-login-social-API)
-    API is called when user signs in using social media.
+### [order/product/list](https://github.com/sagarKumar77/l2e/wiki/API-to-get-the-list-of-products-of-an-order)
+    To get the list of products placed in an order.
 
 ### [member/password/reset](https://github.com/sagarKumar77/l2e/wiki/Member-password-reset-API)
     API is called when user initiates reset password from login screen. 
