@@ -7,8 +7,8 @@
 ### [page/dynamic](https://github.com/sagarKumar77/l2e/wiki/page-dynamic-API)
     To get pages which depend on dynamic parameters (eg: user's location to get specialty stores page).
 
-### [c-set-i](https://github.com/sagarKumar77/l2e/wiki/API-to-delete-an-item)
-    To delete an item from the cart.
+### [store-list](https://github.com/sagarKumar77/l2e/wiki/Store-List-API)
+    To get the list of specialty stores.
 
 ### [c-empty](https://github.com/sagarKumar77/l2e/wiki/Empty-basket-API)
     API to empty the basket.
