@@ -7,13 +7,11 @@
 
 
 ### [order/slot](https://github.com/sagarKumar77/l2e/wiki/API-to-get-available-slots)
-    (As GET)
-    To get available slots for an order.
+    To get available slots for an order (As GET).
 
 
 ### [order/slot](https://github.com/sagarKumar77/l2e/wiki/Change-slot-API)
-    (As POST)
-    To change the slot for an order.
+    To change the slot for an order (As POST).
 
 ### [member/login/social](https://github.com/sagarKumar77/l2e/wiki/Member-login-social-API)
     API is called when user signs in using social media.
