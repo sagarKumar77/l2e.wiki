@@ -22,3 +22,5 @@
 ### [member](https://github.com/sagarKumar77/l2e/wiki/API-to-view-profile)
     API is called when user wants to view the profile.
 
+### [member/password](https://github.com/sagarKumar77/l2e/wiki/change-password-API)
+    To change the password.
