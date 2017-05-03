@@ -5,6 +5,8 @@
 ### [register-device](https://github.com/sagarKumar77/l2e/wiki/Register-device-API)
     To get the visitor id.
 
+### [get-location-detail](https://github.com/sagarKumar77/l2e/wiki/Get-Location-Detail-API)
+    To get the details of a location by passing lat and lng.
 
 ### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
     API is triggered when user signs up.
