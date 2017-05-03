@@ -28,5 +28,5 @@
 ### [member/password](https://github.com/sagarKumar77/l2e/wiki/change-password-API)
     To change the password.
 
-### [member/password](https://github.com/sagarKumar77/l2e/wiki/logout-API)
+### [member/logout](https://github.com/sagarKumar77/l2e/wiki/logout-API)
     Triggered when user logs out from the app.
