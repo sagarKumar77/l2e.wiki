@@ -6,8 +6,8 @@
     API to cancel an order.
 
 
-### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
-    API is triggered when user signs up.
+### [order/slot](https://github.com/sagarKumar77/l2e/wiki/API-to-get-available-slots)
+    To get available slots for an order.
 
 
 ### [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
