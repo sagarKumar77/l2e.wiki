@@ -2,7 +2,7 @@
 |----|-----------|
 |url|/mapi/(version)/order/slot|
 |method|POST|
-|authentication required|No|
+|authentication required|Yes|
 
 ### Request Parameters
  * ```orders``` - String
