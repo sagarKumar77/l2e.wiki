@@ -9,3 +9,6 @@
 
 ### [address/update](https://github.com/sagarKumar77/l2e/wiki/update-address-API)
     To update the current delivery address.
+
+### [order/list-new](https://github.com/sagarKumar77/l2e/wiki/order-list-API)
+    To get the list of orders.
