@@ -18,3 +18,7 @@
 
 ### [member/wallet/list](https://github.com/sagarKumar77/l2e/wiki/Wallet-summary-API)
     To get wallet summary for desired month.
+
+### [member](https://github.com/sagarKumar77/l2e/wiki/API-to-view-profile)
+    API is called when user wants to view the profile.
+
