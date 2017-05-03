@@ -4,6 +4,11 @@
 |method|GET|
 |authentication required|Yes|
 
+### Response Parameters
+ * ```destination``` - JSON Object
+ * ```description``` - JSON Object
+ * ```title``` - JSON Object
+
 ### Sample Response
 
 ```
