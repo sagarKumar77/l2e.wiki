@@ -34,9 +34,8 @@
 ### [order/create](https://github.com/sagarKumar77/l2e/wiki/Create-order-API)
     To place an order and returns complete information about placed order and also the additional message to be displayed to the user.
 
-
-### [member/password/reset](https://github.com/sagarKumar77/l2e/wiki/Member-password-reset-API)
-    API is called when user initiates reset password from login screen. 
+### [order/invoice](https://github.com/sagarKumar77/l2e/wiki/Order-invoice-API)
+    To get the invoice of an order.
 
 ### member/create/social
     API is called when user signs up using social media and is similar to member/login/social but takes an additional request parameter, "city_id".
