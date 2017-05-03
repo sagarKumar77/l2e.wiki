@@ -22,6 +22,8 @@
 ### member/create/social
     API is called when user signs up using social media and is similar to member/login/social but takes an additional request parameter, "city_id".
 
+### [member/referral/appvirality/sync/](https://github.com/sagarKumar77/l2e/wiki/API-to-sync-referral-data)
+    To sync the user key of the current login for referral related transactions.
 
 ### [change-city](https://github.com/sagarKumar77/l2e/wiki/Change-city-API) 
 ###### _API currently unused_ 
