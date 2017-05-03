@@ -2,8 +2,8 @@
     Triggered when users wants to cancel an order and returns the reasons to be displayed for order cancellation.
 
 
-### [register-device](https://github.com/sagarKumar77/l2e/wiki/Register-device-API)
-    To get the visitor id.
+### [order/cancel](https://github.com/sagarKumar77/l2e/wiki/Cancel-order-API)
+    API to cancel an order.
 
 
 ### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
