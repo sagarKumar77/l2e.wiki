@@ -25,6 +25,9 @@
 ### [member/referral/appvirality/sync/](https://github.com/sagarKumar77/l2e/wiki/API-to-sync-referral-data)
     To sync the user key of the current login for referral related transactions.
 
+### [places](https://github.com/sagarKumar77/l2e/wiki/Places-API)
+    To get suggestions about area based on given details about address.
+
 ### [change-city](https://github.com/sagarKumar77/l2e/wiki/Change-city-API) 
 ###### _API currently unused_ 
     To change the selected city.
