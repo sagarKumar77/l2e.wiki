@@ -4,7 +4,7 @@
 |method|POST|
 |authentication required|No|
 
-This API is called every 2 minutes (when the app is alive).
+_This API is called every 2 minutes (when the app is alive)._
 
 **Response Parameters**
 * ```add_to_basket_post_params``` - Json-array of strings that client should pass from ```seller_info``` in product list
