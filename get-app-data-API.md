@@ -4,6 +4,8 @@
 |method|GET|
 |authentication required|No|
 
+###### _This API is called every 6 hours._
+
 ### Request Parameters
 
 * ```cee_feedback_reasons``` - JSON Array
