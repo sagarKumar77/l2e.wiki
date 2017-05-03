@@ -4,8 +4,6 @@
 |method|POST|
 |authentication required|No|
 
-&landmark=&city_id=1&contact_no=9738749877&address_1=%23777&last_name=H%20N&residential_complex=FAke%20fake&nick=&pin=560097&address_2=&id=47255919&area=Vidyaranyapura%20HMT%20Layout&first_name=SAGAR%20KUMAR
-
 ### Request Parameters
  * ```is_default``` - boolean
  * ```landmark``` - String
