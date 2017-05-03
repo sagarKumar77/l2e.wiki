@@ -28,7 +28,7 @@
 ### [places](https://github.com/sagarKumar77/l2e/wiki/Places-API)
     To get suggestions about area based on given details about address.
 
-### [address/update](https://github.com/sagarKumar77/l2e/wiki/update-address-API
+### [address/update](https://github.com/sagarKumar77/l2e/wiki/update-address-API)
     To update the current delivery address.
 
 ### [change-city](https://github.com/sagarKumar77/l2e/wiki/Change-city-API) 
