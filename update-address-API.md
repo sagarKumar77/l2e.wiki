@@ -1,4 +1,3 @@
-address/update
 |Info|Description|
 |----|-----------|
 |url|/mapi/(version)/address/update|
