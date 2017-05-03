@@ -30,7 +30,7 @@
 * [APIs for shopping](https://github.com/sagarKumar77/l2e/wiki/APIs-for-shopping)
 * [APIs to place an order after shopping](https://github.com/sagarKumar77/l2e/wiki/APIs-to-place-an-order-after-shopping)
 * [Dynamic Page APIs](https://github.com/sagarKumar77/l2e/wiki/Dynamic-Page-APIs)
-* [Customer profile related APIs]
+* [Customer profile related APIs](https://github.com/sagarKumar77/l2e/wiki/Customer-profile-related-APIs)
 * [Order specific APIs]
 
 
