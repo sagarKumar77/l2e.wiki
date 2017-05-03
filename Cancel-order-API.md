@@ -1,6 +1,6 @@
 |Info|Description|
 |----|-----------|
-|url|/mapi/(version)/product/list/|
+|url|/mapi/(version)/order/cancel|
 |method|POST|
 |authentication required|Yes|
 
