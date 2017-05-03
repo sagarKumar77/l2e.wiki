@@ -4,8 +4,8 @@
 ### [get-app-data](https://github.com/sagarKumar77/l2e/wiki/get-app-data-API)
     To get information about app, top searches and transaction capabilities.
 
-### [cart](https://github.com/sagarKumar77/l2e/wiki/Cart-API)
-    To get the complete information about the cart.
+### [page/dynamic](https://github.com/sagarKumar77/l2e/wiki/page-dynamic-API)
+    To get pages which depend on dynamic parameters (eg: user's location to get specialty stores page).
 
 ### [c-set-i](https://github.com/sagarKumar77/l2e/wiki/API-to-delete-an-item)
     To delete an item from the cart.
