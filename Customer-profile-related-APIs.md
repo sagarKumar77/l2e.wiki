@@ -7,6 +7,9 @@
 ### [address/list](https://github.com/sagarKumar77/l2e/wiki/address-list-API)
     To get the list of all addresses of a user.
 
+### [address/create](https://github.com/sagarKumar77/l2e/wiki/Add-address-API)
+    To add an address.
+
 ### [address/update](https://github.com/sagarKumar77/l2e/wiki/update-address-API)
     To update the current delivery address.
 
