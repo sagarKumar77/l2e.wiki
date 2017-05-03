@@ -1,6 +1,6 @@
 |Info|Description|
 |----|-----------|
-|url|/mapi/(version)/order/invoice/?referrer=order-history&order_id=26153497|
+|url|/mapi/(version)/order/invoice/|
 |method|GET|
 |authentication required|Yes|
 
