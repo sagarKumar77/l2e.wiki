@@ -1,8 +1,8 @@
 ### [get-app-data-dynamic](https://github.com/sagarKumar77/l2e/wiki/API-to-get-dynamic-app-data)
     To get various details which may not be same at every instant or for every client (eg: speciality_stores_info)
 
-### [get-app-data-dynamic](https://github.com/sagarKumar77/l2e/wiki/Cart-teaser-API)
-    To get the product details that the user may want to buy before checkout (based on previous orders).
+### [get-app-data](https://github.com/sagarKumar77/l2e/wiki/get-app-data-API)
+    To get information about app, top searches and transaction capabilities.
 
 ### [cart](https://github.com/sagarKumar77/l2e/wiki/Cart-API)
     To get the complete information about the cart.
