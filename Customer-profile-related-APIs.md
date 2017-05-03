@@ -12,3 +12,6 @@
 
 ### [order/list-new](https://github.com/sagarKumar77/l2e/wiki/order-list-API)
     To get the list of orders.
+
+### [member/wallet](https://github.com/sagarKumar77/l2e/wiki/API-to-get-wallet-status)
+    To get current wallet status.
