@@ -1,5 +1,5 @@
-### [cities](https://github.com/sagarKumar77/l2e/wiki/Cities-API) 
-    To get the details of all the cities served by BigBasket.
+### [order/cancel-reason](https://github.com/sagarKumar77/l2e/wiki/API-to-get-reasons-for-order-cancellation) 
+    Triggered when users wants to cancel an order and returns the reasons to be displayed for order cancellation.
 
 
 ### [register-device](https://github.com/sagarKumar77/l2e/wiki/Register-device-API)
