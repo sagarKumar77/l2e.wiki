@@ -31,7 +31,7 @@
 * [Cart APIs](https://github.com/sagarKumar77/l2e/wiki/cart-APIs)
 * [APIs to place order](https://github.com/sagarKumar77/l2e/wiki/APIs-to-place-order)
 * [Dynamic Page APIs](https://github.com/sagarKumar77/l2e/wiki/Dynamic-Page-APIs)
-* [Customer profile related APIs](https://github.com/sagarKumar77/l2e/wiki/Customer-profile-related-APIs)
+* [User account APIs](https://github.com/sagarKumar77/l2e/wiki/User-account-APIs)
 * [Order specific APIs](https://github.com/sagarKumar77/l2e/wiki/Order-specific-APIs)
 
 
