@@ -25,9 +25,6 @@
 ### [add-order-products](https://github.com/sagarKumar77/l2e/wiki/Add-order-products-API)
     To add products of previous orders to the basket.
 
-### [places](https://github.com/sagarKumar77/l2e/wiki/Places-API)
-    To get suggestions about area based on given details about address.
-
 ### [address/list](https://github.com/sagarKumar77/l2e/wiki/address-list-API)
     To get the list of all addresses of a user.
 
