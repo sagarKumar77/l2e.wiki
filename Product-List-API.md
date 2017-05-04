@@ -34,7 +34,7 @@
               ],...
 },...]
 ```
- * ```filter_on``` - JSON Array
+ * ```filtered_on``` - JSON Array
 ```
 [{"filter_slug":<string>, "values": <JSON Array of Strings>},...]
 ```
@@ -62,6 +62,25 @@ For all the ```tab_info``` elements, where ```page``` is ```-1``` the client sho
 {'<string>': <integer>,...}
 ```
  * ```header_sel``` - Integer, specifies the index to be selected by default in the ```header_section``` when displaying the dropdown
+
+ * ```screen_name``` - String
+ * ```category_index``` - integer
+ * ```categories``` - JSON Array
+```
+[
+   {
+        "count": <integer>,
+        "destination": <string>,
+        "dest_type": <string>,
+        "dest_slug": <string>,
+   },
+  {
+         "navigation": <string>,
+         "title": <string>,
+  }
+]
+
+```
 
 ## Product List Next Page API
 
