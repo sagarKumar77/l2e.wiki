@@ -1,6 +1,9 @@
 ### [member/referral/appvirality/sync/](https://github.com/sagarKumar77/l2e/wiki/API-to-sync-referral-data)
     To sync the user key of the current login for referral related transactions.
 
+### [store-list](https://github.com/sagarKumar77/l2e/wiki/Store-List-API)
+    To get the list of specialty stores.
+
 ### [order/list-new](https://github.com/sagarKumar77/l2e/wiki/order-list-API)
     To get the list of orders.
 
