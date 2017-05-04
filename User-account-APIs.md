@@ -1,6 +1,12 @@
 ### [member/referral/appvirality/sync/](https://github.com/sagarKumar77/l2e/wiki/API-to-sync-referral-data)
     To sync the user key of the current login for referral related transactions.
 
+### [product/group](https://github.com/sagarKumar77/l2e/wiki/Smart-basket-product-list-API)
+    API is triggered when user needs smart basket and returns product info group wise; empty smart basket message (if smart basket is empty).
+
+### [product/summary](https://github.com/sagarKumar77/l2e/wiki/Product-Summary-API)
+    To get detailed information about a sku including store availability related data.
+
 ### [store-list](https://github.com/sagarKumar77/l2e/wiki/Store-List-API)
     To get the list of specialty stores.
 
