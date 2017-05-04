@@ -27,8 +27,8 @@
 #### APIs consumed by mobile app
 * [Mobile-app API spec](https://github.com/sagarKumar77/l2e/wiki/Mobile-App-API-spec-(latest-version))
 * [APIs which executes with visitor id](https://github.com/sagarKumar77/l2e/wiki/APIs-which-executes-with-visitor-id)
-* [APIs for browsing products](https://github.com/sagarKumar77/l2e/wiki/APIs-for-shopping)
-* [APIs to place order](https://github.com/sagarKumar77/l2e/wiki/APIs-to-place-an-order-after-shopping)
+* [APIs for browsing products](https://github.com/sagarKumar77/l2e/wiki/APIs-for-browsing-products)
+* [APIs to place order](https://github.com/sagarKumar77/l2e/wiki/APIs-to-place-order)
 * [Dynamic Page APIs](https://github.com/sagarKumar77/l2e/wiki/Dynamic-Page-APIs)
 * [Customer profile related APIs](https://github.com/sagarKumar77/l2e/wiki/Customer-profile-related-APIs)
 * [Order specific APIs](https://github.com/sagarKumar77/l2e/wiki/Order-specific-APIs)
