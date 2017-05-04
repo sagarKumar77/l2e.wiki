@@ -5,7 +5,7 @@
     API is triggered when user needs smart basket and returns product info group wise; empty smart basket message (if smart basket is empty).
 
 ### [product/summary](https://github.com/sagarKumar77/l2e/wiki/Product-Summary-API)
-    To get detailed information about a sku including store availability related data.
+    To get detailed information about a sku including store availability info.
 
 ### [store-list](https://github.com/sagarKumar77/l2e/wiki/Store-List-API)
     To get the list of specialty stores.
