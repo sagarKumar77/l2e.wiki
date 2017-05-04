@@ -68,16 +68,15 @@ For all the ```tab_info``` elements, where ```page``` is ```-1``` the client sho
  * ```categories``` - JSON Array
 ```
 [
-   {
-        "count": <integer>,
-        "destination": <string>,
-        "dest_type": <string>,
-        "dest_slug": <string>,
-   },
   {
+        "count": <integer>,
+        "destination": {
+             "dest_type": <string>,
+             "dest_slug": <string>,
+            },
          "navigation": <string>,
          "title": <string>,
-  }
+  }...
 ]
 ```
 
