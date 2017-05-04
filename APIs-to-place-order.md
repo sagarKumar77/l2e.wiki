@@ -1,18 +1,3 @@
-### [cart/summary](https://github.com/sagarKumar77/l2e/wiki/Cart-summary-API)
-    To get the cart summary and information.
-
-### [cart/teaser](https://github.com/sagarKumar77/l2e/wiki/Cart-teaser-API)
-    To get the product details that the user may want to buy before checkout (based on previous orders).
-
-### [cart](https://github.com/sagarKumar77/l2e/wiki/Cart-API)
-    To get the complete information about the cart.
-
-### [c-set-i](https://github.com/sagarKumar77/l2e/wiki/API-to-delete-an-item)
-    To delete an item from the cart.
-
-### [c-empty](https://github.com/sagarKumar77/l2e/wiki/Empty-basket-API)
-    API to empty the basket.
-
 ### [set-current-address](https://github.com/sagarKumar77/l2e/wiki/Set-current-address-API)
     Changes the delivery address and internally performs qc_validation and returns qc_validation_errors_data.
 
@@ -36,20 +21,3 @@
 
 ### [order/invoice](https://github.com/sagarKumar77/l2e/wiki/Order-invoice-API)
     To get the invoice of an order.
-
-### member/create/social
-    API is called when user signs up using social media and is similar to member/login/social but takes an additional request parameter, "city_id".
-
-
-### [change-city](https://github.com/sagarKumar77/l2e/wiki/Change-city-API) 
-###### _API currently unused_ 
-    To change the selected city.
-
-### [get-area-info](https://github.com/sagarKumar77/l2e/wiki/Get-area-information-API)
-###### _API currently unused_
-    To get all the details about the areas in the city.
-
-
-### [update-version-number](https://github.com/sagarKumar77/l2e/wiki/Update-version-number-API)
-###### _API currently unused_
-    To update the version number of the app.
