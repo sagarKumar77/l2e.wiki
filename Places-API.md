@@ -2,9 +2,7 @@
 |----|-----------|
 |url|/mapi/(version)/places|
 |method|GET|
-|authentication required|Yes|
-
-fields=[%22display_name%22,%22pincode%22,%22street%22,%22landmark%22]&limit=5
+|authentication required|No|
 
 ### Request Parameters
  * ```city_id``` - integer
