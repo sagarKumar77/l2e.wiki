@@ -9,7 +9,7 @@
 * ```lng``` - Map longitude
 
 **Response Parameters**
-* ```addresses``` - Json Object:
+
 ```
 
     {
