@@ -20,7 +20,7 @@
     API is called when user signs in using social media.
 
 ### [member/password/reset](https://github.com/sagarKumar77/l2e/wiki/Member-password-reset-API)
-    API is called when user initiates reset password from login screen. 
+    API is called when user clicks "forgot password" from login screen. 
 
 ### member/create/social
     API is called when user signs up using social media and is similar to member/login/social but takes an additional request parameter, "city_id".
