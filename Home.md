@@ -32,8 +32,6 @@
 * [APIs to place order](https://github.com/sagarKumar77/l2e/wiki/APIs-to-place-order)
 * [Dynamic Page APIs](https://github.com/sagarKumar77/l2e/wiki/Dynamic-Page-APIs)
 * [User account APIs](https://github.com/sagarKumar77/l2e/wiki/User-account-APIs)
-* [Order specific APIs](https://github.com/sagarKumar77/l2e/wiki/Order-specific-APIs)
-
 
 #### Payments
 * [Mobile Payment APIs](https://github.com/BigBasket/BigBasket/wiki/Mobile-Payment-APIs)
