@@ -24,6 +24,11 @@
 ### member/create/social
     API is called when user signs up using social media and is similar to member/login/social but takes an additional request parameter, "city_id".
 
+### [get-app-data-dynamic](https://github.com/sagarKumar77/l2e/wiki/API-to-get-dynamic-app-data)
+    To get various details which may not be same at every instant or for every client (eg: specialty_stores_info)
+
+### [get-app-data](https://github.com/sagarKumar77/l2e/wiki/get-app-data-API)
+    To get information about app, top searches and transaction capabilities.
 
 ### [change-city](https://github.com/sagarKumar77/l2e/wiki/Change-city-API) 
 ###### _API currently unused_ 
