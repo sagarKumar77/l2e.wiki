@@ -7,8 +7,9 @@
 ### Response Parameters
  * ```wallet``` - JSON Object
  * ```more_info``` - JSON Object
-```
+
 ### Sample Response
+```
 
 {
   "status": 0,
@@ -26,3 +27,5 @@
     }
   }
 }
+
+```
