@@ -11,7 +11,13 @@
 ### Sample Response
 
 ```
-"sub_menu": {
+
+{
+  "status": 0,
+  "message": "success",
+  "response": {
+    "section_info": {
+      "sub_menu": {
         "11": [
           {
             "description": null,
@@ -24,30 +30,48 @@
             "item_type": null,
             "show_criteria": "all",
             "id": "si_discounts"
+          },...
+        ],...
+      },
+      "screen_name": "Main Menu",
+      "analytics_attr": {
+        
+      },
+      "base_img_url": "http://release.bigbasket.com/media/uploads/section_item/images/",
+      "menu_items": [
+        {
+          "description": null,
+          "title": "Home",
+          "type": 1,
+          "destination": {
+            "dest_type": "home",
+            "dest_slug": ""
           },
+          "item_type": null,
+          "show_criteria": "all",
+          "id": "si_home"
+        },...
+      ]
+    },
+    "menu_data": {
+      "sub_menu": {
+        "11": [
           {
             "description": null,
-            "title": "Promotions",
+            "title": "Discounts",
             "type": 1,
             "destination": {
-              "dest_type": "promo_list",
+              "dest_type": "discount",
               "dest_slug": ""
             },
             "item_type": null,
             "show_criteria": "all",
-            "id": "si_promotions"
-          },
-          {
-            "description": null,
-            "title": "Bundle Packs",
-            "type": 1,
-            "destination": {
-              "dest_type": "product_list",
-              "dest_slug": "bundle-pack"
-            },
-            "item_type": null,
-            "show_criteria": "all",
-            "id": "si_bundle_packs"
-          }
-        ]....,
+            "id": "si_discounts"
+          },...
+        ]
+      },
+    "cache_duration": 20
+  }
+}
+
 ```
