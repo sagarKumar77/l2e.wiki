@@ -1,16 +1,17 @@
 ### [cities](https://github.com/sagarKumar77/l2e/wiki/Cities-API) 
     To get the details of all the cities served by BigBasket.
 
-
 ### [register-device](https://github.com/sagarKumar77/l2e/wiki/Register-device-API)
     To get the visitor id.
 
 ### [get-location-detail](https://github.com/sagarKumar77/l2e/wiki/Get-Location-Detail-API)
     To get the details of a location by passing lat and lng.
 
+### [places](https://github.com/sagarKumar77/l2e/wiki/Places-API)
+    To get suggestions about area based on given details about address.
+
 ### [member/create](https://github.com/sagarKumar77/l2e/wiki/Member-create-API)
     API is triggered when user signs up.
-
 
 ### [member/login](https://github.com/sagarKumar77/l2e/wiki/Member-login-API)
     API is called when user logs in to the account.
