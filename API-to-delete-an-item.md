@@ -2,7 +2,7 @@
 |----|-----------|
 |url|/mapi/(version)/c-set-i|
 |method|POST|
-|authentication required||
+|authentication required|No|
 
 ### Request Parameters
  * ```prod_id``` - String
