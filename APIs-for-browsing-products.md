@@ -13,12 +13,6 @@
 ### [product/(product_variant_id)/notify-me/](https://github.com/sagarKumar77/l2e/wiki/Notify-user-API)
     This API is triggered when user wants to be notified when an OOS product becomes available.
 
-### [product/group](https://github.com/sagarKumar77/l2e/wiki/Smart-basket-product-list-API)
-    API is triggered when user needs smart basket and returns product info group wise; empty smart basket message (if smart basket is empty).
-
-### [product/summary](https://github.com/sagarKumar77/l2e/wiki/Product-Summary-API)
-    To get detailed information about a sku including store availability related data.
-
 ### [page/discount](https://github.com/sagarKumar77/l2e/wiki/Discount-page-API)
     This is triggered when user wants to shop by discounts. 
 
