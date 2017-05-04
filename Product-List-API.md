@@ -79,7 +79,6 @@ For all the ```tab_info``` elements, where ```page``` is ```-1``` the client sho
          "title": <string>,
   }
 ]
-
 ```
 
 ## Product List Next Page API
