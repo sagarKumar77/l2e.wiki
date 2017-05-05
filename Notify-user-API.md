@@ -2,7 +2,7 @@
 
 |Info|Description|
 |----|-----------|
-|url|/mapi/(version)/product/list/|
+|url|/mapi/(version)/product/(product_variant_id)/notify-me/|
 |method|POST|
 |authentication required|Yes|
 
