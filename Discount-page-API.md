@@ -11,7 +11,8 @@
 
 ### Sample Response
 
-```
+```json
+
 "c_summary": {
     "saving": "0.00",
     "total": "0.00",
@@ -79,6 +80,25 @@
                 "rendering_id": 112233
               }
             },
-            .....
+          ],
+          "section_type": "ad_image"
+        }
+      ],
+      "screen_name": "BROWSE BY CATEGORIES",
+      "renderers": {
+        "112233": {
+          "orientation": 0,
+          "ordering": "i,t,d",
+          "background_color": "#00000000",
+          "text_color": "#FFFFFF",
+          "visible": 1,
+          "margin": 0,
+          "alignment": 2
+        }
+      }
+    }
+  }
+}
+
 ```
   
