@@ -12,31 +12,31 @@
 
 ### Sample Response
 
-```
+```json
 
-"promo_categories": [
+{
+  "status": 0,
+  "message": "success",
+  "response": {
+    "promo_categories": [
       {
         "promos": [
           {
-            "promo_desc_line1": "Free Nandini GoodLife Toned ",
-            "promo_desc_line2": "Milk 500 ml",
-            "promo_type": "min_order_free_product",
-            "promo_id": 131192,
-            "promo_name": "Free Nandini GoodLife Toned Milk 500ml ",
-            "icon": "http://www.bigbasket.com/media/uploads/promo_images/promo/large_logo/242671_4-nandini-goodlife-toned-milk_9517.jpg"
+            "promo_desc_line1": "Buy 1 Mamy Poko Pants Diapers & Get 20% Off",
+            "promo_desc_line2": "Buy 2 Get additional 5% Off.",
+            "promo_type": "customized_combo",
+            "promo_id": 141561,
+            "promo_name": " Offer on Mamy Poko Pants Style Diapers ",
+            "icon": "http://www.bigbasket.com/media/uploads/promo_images/promo/large_logo/40058754_2-mamy-poko-pants-style-diapers-medium_10524.jpg"
           },
           {
-            "promo_desc_line1": "Buy 2 bb Royal Green Tea",
-            "promo_desc_line2": "At Rs.99/-",
-            "promo_type": "customized_combo",
-            "promo_id": 137309,
-            "promo_name": "Special Offer on bb Royal Green Tea",
-            "icon": "http://www.bigbasket.com/media/uploads/promo_images/promo/large_logo/40092351_8-bb-royal-green-tea_10167.jpg"
-          },.....
-],
-        "desc": "Enjoy your May Shopping with Great Offers from bigbasket",
-        "id": 24,
-        "name": "Magical May Offers!",
-        "icon": "http://www.bigbasket.com/media/uploads/promo_images/promo_category/large_logo/Magical.jpg"
-      },....
-```
+            "promo_desc_line1": "Buy any Butter/Cheese/Jam or any Egg",
+            "promo_desc_line2": "Fresho Bread at Rs. 15",
+            "promo_type": "discount_price",
+            "promo_id": 142261,
+            "promo_name": "Fresho Bread at Rs.15/-",
+            "icon": "http://www.bigbasket.com/media/uploads/promo_images/promo/large_logo/40013625_2-fresho-bread-brown-chemical-free_10601.jpg"
+          },...
+        ],...
+  }
+}
