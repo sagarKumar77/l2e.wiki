@@ -14,9 +14,11 @@
 Sample Response
 ```json
 {
-    "status": "OK",
-    "message": null,
-    "visitor_id": "MzE1MjQ2NTQ0Mw==",
-    "settings": {}
+  "status": "OK",
+  "message": null,
+  "visitor_id": "Mjk1NDkyMTUwNg==",
+  "settings": {
+    "enable_member_referral": true
+  }
 }
 ```
