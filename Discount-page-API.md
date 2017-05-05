@@ -38,8 +38,8 @@
                 "rendering_id": 112233
               },
               "image_name": "discount_bin_25.jpg"
-            },
-            ......          ],
+            },...          
+          ],
           "section_type": "ad_image"
         }
       ],
@@ -79,7 +79,7 @@
                 "text": "4290 Products",
                 "rendering_id": 112233
               }
-            },
+            },...
           ],
           "section_type": "ad_image"
         }
