@@ -9,5 +9,5 @@ When 'git status' is run, all the changes could be trackable, add the pages usin
 
 **Pushed changes are directly reflected on master**
 
-[For further details about adding and editing wiki pages locally.](https://help.github.com/articles/adding-and-editing-wiki-pages-locally)
+[For further details about adding and editing wiki pages locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally)
  
