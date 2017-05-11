@@ -8,4 +8,6 @@ Copy the "Mobile app APIs (version number)" page and create a new page by changi
 When 'git status' is run, all the changes could be trackable, add the pages using 'git add' and Do a 'git push'.
 
 **Pushed changes are directly reflected on master**
+
+For further details about adding and editing wiki pages locally.(https://help.github.com/articles/adding-and-editing-wiki-pages-locally)
  
