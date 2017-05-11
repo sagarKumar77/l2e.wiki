@@ -4,7 +4,7 @@ Then clone the wiki similar to the cloning of any other git repository.Select th
 
 Add new pages, if there are any specific changes for the current version.
 
-Copy the "Mobile app APIs (version number)" page and create a new page by changing the version number and change the links foreach API inside each API category to the new pages created for the current version.
+Copy the "Mobile app APIs (version number)" page and create a new page by changing the version number and change the links foreach API inside each API category to redirect to the new pages created for the current version.
 When 'git status' is run, all the changes could be trackable, add the pages using 'git add' and Do a 'git push'.
 
 **Pushed changes are directly reflected on master**
