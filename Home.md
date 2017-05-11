@@ -25,13 +25,7 @@
 * [Lessons learnt during New Producer/Consumer rollout related to Kafka Migration](Lessons-learnt-during-New-Producer-Consumer-rollout-related-to-Kafka-Migration)
 
 #### APIs consumed by mobile app
-* [Mobile-app API spec](https://github.com/sagarKumar77/l2e/wiki/Mobile-App-API-spec-(latest-version))
-* [APIs which executes with visitor id](https://github.com/sagarKumar77/l2e/wiki/APIs-which-executes-with-visitor-id)
-* [APIs for browsing products](https://github.com/sagarKumar77/l2e/wiki/APIs-for-browsing-products)
-* [Cart APIs](https://github.com/sagarKumar77/l2e/wiki/cart-APIs)
-* [APIs to place order](https://github.com/sagarKumar77/l2e/wiki/APIs-to-place-order)
-* [Dynamic Page APIs](https://github.com/sagarKumar77/l2e/wiki/Dynamic-Page-APIs)
-* [User account APIs](https://github.com/sagarKumar77/l2e/wiki/User-account-APIs)
+* [Mapi APIs](https://github.com/sagarKumar77/l2e/wiki/Mapi-versions)
 
 #### Payments
 * [Mobile Payment APIs](https://github.com/BigBasket/BigBasket/wiki/Mobile-Payment-APIs)
