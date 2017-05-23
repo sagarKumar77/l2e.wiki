@@ -15,10 +15,9 @@
 |[cart/summary](https://github.com/BigBasket/BigBasket/wiki/Cart-summary-API)|
 |[cart/teaser](https://github.com/BigBasket/BigBasket/wiki/Cart-teaser-API)|
 |[cities](https://github.com/BigBasket/BigBasket/wiki/Cities-API)|
-|[get-location-detail](https://github.com/BigBasket/BigBasket/wiki/Get-Location-Detail-API)|
 |[get-app-data](https://github.com/BigBasket/BigBasket/wiki/get-app-data-API)|
 |[get-app-data-dynamic](https://github.com/BigBasket/BigBasket/wiki/API-to-get-dynamic-app-data)|
-|[places](https://github.com/BigBasket/BigBasket/wiki/Places-API)|
+|[get-location-detail](https://github.com/BigBasket/BigBasket/wiki/Get-Location-Detail-API)|
 |[member](https://github.com/BigBasket/BigBasket/wiki/API-to-view-profile)|
 |[member/create](https://github.com/BigBasket/BigBasket/wiki/Member-create-API)|
 |member/create/social|
@@ -38,13 +37,14 @@
 |[order/list-new](https://github.com/BigBasket/BigBasket/wiki/order-list-API)|
 |[order/potential/create](https://github.com/BigBasket/BigBasket/wiki/Create-potential-order-API)|
 |[order/product/list](https://github.com/BigBasket/BigBasket/wiki/API-to-get-the-list-of-products-of-an-order)|
+|[order/shipment](https://github.com/BigBasket/BigBasket/wiki/Order-shipment-API)|
 |[order/slot - GET](https://github.com/BigBasket/BigBasket/wiki/API-to-get-available-slots)|
 |[order/slot - POST](https://github.com/BigBasket/BigBasket/wiki/Change-slot-API)|
-|[order/shipment](https://github.com/BigBasket/BigBasket/wiki/Order-shipment-API)|
 |[page/discount](https://github.com/BigBasket/BigBasket/wiki/Discount-page-API)|
 |[page/dynamic](https://github.com/BigBasket/BigBasket/wiki/page-dynamic-API)|
 |[page/home](https://github.com/BigBasket/BigBasket/wiki/Home-page-API)|
 |[page/menu](https://github.com/BigBasket/BigBasket/wiki/Page-menu-API)|
+|[places](https://github.com/BigBasket/BigBasket/wiki/Places-API)|
 |[product/detail](https://github.com/BigBasket/BigBasket/wiki/Product-detail-API)|
 |[product/group](https://github.com/BigBasket/BigBasket/wiki/Smart-basket-product-list-API)|
 |[product/list](https://github.com/BigBasket/BigBasket/wiki/Product-List-API)|
