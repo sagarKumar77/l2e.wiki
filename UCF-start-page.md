@@ -1,2 +1,2 @@
-![](https://drive.google.com/drive/u/0/folders/0B8ntaxQ7xQFJZ21OQy1hVEVHblE)# Use Case Flow with respect to MAPI APIs
+![](https://drive.google.com/open?id=0B8ntaxQ7xQFJcVQxSzVGRjFrLUk)# Use Case Flow with respect to MAPI APIs
 [Start]
