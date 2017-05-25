@@ -8,3 +8,9 @@ In this screen, following APIs may be called:(Home screenshot)
 |||
 |||
 |||
+product/group
+product/list
+product/summary
+store-list
+sponsored-items
+autosearch home page search
